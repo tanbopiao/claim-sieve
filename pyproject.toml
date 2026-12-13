@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-sieve"
+version = "0.1.0"
+description = "陈述分级与来源锚定算子：把输入文本分级为客观事实/推演猜想/主观观点，识别来源锚，过滤无来源断言碎片，输出纯度评分（P4 真值对账通用封装件）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["claims", "fact-checking", "classification", "provenance", "truth"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://www.huodouai.com/whitepaper/operator-27.html"
+
+[project.scripts]
+claim-sieve = "claim_sieve.__main__:main"
+
+[tool.setuptools]
+packages = ["claim_sieve"]
