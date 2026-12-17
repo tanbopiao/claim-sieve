@@ -8,7 +8,9 @@ import sys
 from .core import audit_text
 
 
-def main(argv: list) -> int:
+def main(argv: list | None = None) -> int:
+    if argv is None:
+        argv = sys.argv[1:]
     if len(argv) != 1:
         print("用法: python -m claim_sieve <文本文件>", file=sys.stderr)
         return 2

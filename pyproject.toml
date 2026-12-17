@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "claim-sieve"
-version = "0.1.0"
+version = "0.1.1"
 description = "陈述分级与来源锚定算子：把输入文本分级为客观事实/推演猜想/主观观点，识别来源锚，过滤无来源断言碎片，输出纯度评分（P4 真值对账通用封装件）"
 readme = "README.md"
 requires-python = ">=3.8"

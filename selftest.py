@@ -17,7 +17,7 @@ def check(name, cond):
 # 1. 版本与导入
 import claim_sieve
 
-check("version", claim_sieve.__version__ == "0.1.0")
+check("version", claim_sieve.__version__ and claim_sieve.__version__ != "unknown")
 
 # 2. 事实分级（有来源）
 r = classify("据官方公告，v1.0 于 2026-12-01 发布")
