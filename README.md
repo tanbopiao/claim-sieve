@@ -10,6 +10,15 @@
 pip install claim-sieve
 ```
 
+## Agent 一键接入
+
+```bash
+pip install claim-sieve
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## 快速上手
 
 ```python
